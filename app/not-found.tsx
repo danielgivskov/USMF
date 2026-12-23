@@ -1,0 +1,1 @@
+import Link from "next/link";export default function N(){return <section className="grid min-h-screen place-content-center bg-char px-5 text-center text-white"><h1 className="text-5xl">Page not found</h1><Link href="/" className="btn mt-8 bg-blue">Go to the home page</Link></section>}

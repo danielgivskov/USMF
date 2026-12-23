@@ -1,0 +1,13 @@
+import Hero from "../components/Hero";
+import {Services,Industries,Gallery,CTA,Reveal,Buttons} from "../components/ui";
+import Bead from "../components/Bead";
+const faq=[["What do you need for a quote?","Drawings, photos or a sketch, rough dimensions, the material and when you need it."],["Which metals do you work with?","Steel, stainless steel and aluminum."],["Can you repair or modify existing pieces?","Yes. Send photos of the part and describe what needs to change."],["Where do you work?","We are based in Dania Beach and serve Fort Lauderdale, Miami, Palm Beach and South Florida."]];
+const why=["Precision craftsmanship","Fast turnaround","Certified welding","Commercial and residential","Custom solutions","South Florida based"];
+export default function Home(){return <><Hero/><Bead/>
+<section className="sec wrap"><h2 className="h2">Fabrication, welding and cutting under one roof</h2><Services limit={6}/></section>
+<section className="sec bg-neutral-100"><div className="wrap"><h2 className="h2">Why choose us</h2><ul className="grid gap-x-12 md:grid-cols-3">{why.map(w=><li key={w} className="border-t-2 border-char py-6 text-xl font-semibold">{w}</li>)}</ul></div></section>
+<section className="sec bg-char text-white"><div className="wrap"><h2 className="h2">Industries we serve</h2><Industries/></div></section>
+<section className="sec wrap"><Reveal><h2 className="h2">Our work</h2></Reveal><Gallery/></section>
+<section className="sec bg-neutral-100"><div className="wrap"><h2 className="h2">Customer reviews</h2><div className="grid gap-4 md:grid-cols-3">{["contractor","marine","homeowner"].map(t=><blockquote key={t} className="border border-white bg-white/70 p-8 shadow-xl backdrop-blur"><p>[Placeholder: add a real {t} review]</p><footer className="mt-6 text-sm">Customer name, company</footer></blockquote>)}</div></div></section>
+<section className="sec bg-char text-white"><div className="wrap grid items-center gap-10 md:grid-cols-2"><div><h2 className="h2">Walk around a build</h2><p>An aluminum fabrication on our shop floor.</p></div><video controls muted playsInline preload="none" poster="/images/build.jpg" aria-label="Walkaround of an aluminum build" className="mx-auto w-full max-w-sm"><source src="/build.mp4" type="video/mp4"/></video></div></section>
+<section className="sec wrap"><h2 className="h2">Common questions</h2>{faq.map(([q,a])=><details key={q} className="border-t border-steel py-5"><summary className="cursor-pointer text-xl font-semibold">{q}</summary><p className="mt-3 max-w-2xl">{a}</p></details>)}</section><CTA/><section className="sec wrap"><h2 className="h2">Tell us what you need built</h2><p>Contractors, architects, municipalities and homeowners are welcome.</p><Buttons/></section></>}

@@ -1,0 +1,3 @@
+import {PageHero,CTA,Counter} from "../../components/ui";
+export const metadata={title:"Steel Fabrication South Florida",description:"A Dania Beach fabrication company serving South Florida.",alternates:{canonical:"/about"}};
+export default function Page(){return <><PageHero title="Built in South Florida" text="A Dania Beach fabrication company serving South Florida." img="angles"/><section className="sec wrap"><p className="mb-16 max-w-2xl text-2xl">From a single bracket to a structural package, we fabricate to your drawings, measurements and schedule.</p><div className="grid gap-8 md:grid-cols-3"><Counter to={16} label="Fabrication services"/><Counter to={7} label="Industries served"/><Counter to={3} label="South Florida counties"/></div></section><CTA/></>}

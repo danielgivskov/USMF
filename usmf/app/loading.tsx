@@ -1,0 +1,1 @@
+export default function L(){return <div role="status" className="grid min-h-screen place-items-center"><span className="h-12 w-12 animate-spin rounded-full border-4 border-steel border-t-blue"/><span className="sr-only">Loading</span></div>}
